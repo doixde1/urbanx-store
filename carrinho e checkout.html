@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - URBANX STORE</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; }
+        .header { display: flex; justify-content: space-between; align-items: center; padding: 20px; background-color: #333; color: white; }
+        .header .menu a { color: white; margin: 0 15px; text-decoration: none; }
+        .checkout-section { padding: 50px; max-width: 800px; margin: 0 auto; }
+        .checkout-step { margin-bottom: 20px; border-bottom: 1px solid #eee; padding-bottom: 20px; }
+        .checkout-step input, .checkout-step select { width: 100%; padding: 10px; margin-bottom: 10px; }
+        .checkout-summary { border: 1px solid #ccc; padding: 15px; background-color: #f9f9f9; }
+        .confirm-button { width: 100%; padding: 15px; background-color: #000; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">URBANX STORE</div>
+    <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="loja.html">Loja</a>
+        <a href="colecoes.html">Coleções</a>
+        <a href="sobre.html">Sobre Nós</a>
+        <a href="contato.html">Contato</a>
+        <a href="carrinho.html">Carrinho 🛒</a>
+        <input type="text" placeholder="Busca 🔍">
+    </nav>
+</header>
+
+<section class="checkout-section">
+    <h1>Finalizar Compra</h1>
+    <form>
+        <div class="checkout-step">
+            <h2>1. Resumo do Pedido</h2>
+            <div class="checkout-summary">
+                <p>Produto 1: R$ 89,90</p>
+                <p>Produto 2: R$ 249,90</p>
+                <p><strong>Total: R$ 339,80</strong></p>
+            </div>
+        </div>
+
+        <div class="checkout-step">
+            <h2>2. Dados Pessoais</h2>
+            <input type="text" placeholder="Nome Completo" required>
+            <input type="email" placeholder="E-mail" required>
+            <input type="tel" placeholder="Telefone" required>
+        </div>
+
+        <div class="checkout-step">
+            <h2>3. Endereço de Entrega</h2>
+            <input type="text" placeholder="CEP" required>
+            <input type="text" placeholder="Rua" required>
+            <input type="text" placeholder="Número" required>
+            <input type="text" placeholder="Bairro" required>
+            <input type="text" placeholder="Cidade" required>
+            <input type="text" placeholder="Estado" required>
+        </div>
+
+        <div class="checkout-step">
+            <h2>4. Método de Pagamento</h2>
+            <select>
+                <option>Pix</option>
+                <option>Cartão de Crédito</option>
+                <option>Boleto Bancário</option>
+            </select>
+        </div>
+
+        <div class="checkout-step">
+            <h2>5. Confirmação</h2>
+            <button class="confirm-button" type="submit">Confirmar Pagamento</button>
+        </div>
+    </form>
+</section>
+
+</body>
+</html>

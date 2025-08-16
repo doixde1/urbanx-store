@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho - URBANX STORE</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; }
+        .header { display: flex; justify-content: space-between; align-items: center; padding: 20px; background-color: #333; color: white; }
+        .header .menu a { color: white; margin: 0 15px; text-decoration: none; }
+        .cart-section { padding: 50px; }
+        .cart-item { display: flex; align-items: center; border-bottom: 1px solid #ccc; padding: 15px 0; }
+        .cart-item img { width: 80px; height: 80px; margin-right: 20px; }
+        .cart-item-info { flex-grow: 1; }
+        .total { text-align: right; font-size: 1.5em; margin-top: 20px; }
+        .checkout-button { display: block; width: 200px; margin: 20px auto; padding: 10px; text-align: center; background-color: #000; color: white; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">URBANX STORE</div>
+    <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="loja.html">Loja</a>
+        <a href="colecoes.html">Coleções</a>
+        <a href="sobre.html">Sobre Nós</a>
+        <a href="contato.html">Contato</a>
+        <a href="carrinho.html">Carrinho 🛒</a>
+        <input type="text" placeholder="Busca 🔍">
+    </nav>
+</header>
+
+<section class="cart-section">
+    <h1>Seu Carrinho</h1>
+    <div class="cart-item">
+        <img src="https://via.placeholder.com/80" alt="Produto 1">
+        <div class="cart-item-info">
+            <h3>Camiseta Urban Style</h3>
+            <p>Quantidade: 1</p>
+            <p>Preço: R$ 89,90</p>
+        </div>
+    </div>
+    <div class="cart-item">
+        <img src="https://via.placeholder.com/80" alt="Produto 2">
+        <div class="cart-item-info">
+            <h3>Jaqueta Bomber</h3>
+            <p>Quantidade: 1</p>
+            <p>Preço: R$ 249,90</p>
+        </div>
+    </div>
+    <div class="total">
+        <p>Total: R$ 339,80</p>
+    </div>
+    <a href="checkout.html" class="checkout-button">Finalizar Compra</a>
+</section>
+
+</body>
+</html>

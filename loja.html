@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja - URBANX STORE</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; }
+        .header { display: flex; justify-content: space-between; align-items: center; padding: 20px; background-color: #333; color: white; }
+        .header .menu a { color: white; margin: 0 15px; text-decoration: none; }
+        .main-content { display: flex; padding: 20px; }
+        .sidebar { width: 250px; margin-right: 20px; }
+        .sidebar h3 { border-bottom: 1px solid #ccc; padding-bottom: 5px; }
+        .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; flex-grow: 1; }
+        .product-card { border: 1px solid #eee; padding: 15px; text-align: center; }
+        .product-card img { max-width: 100%; height: auto; }
+        @media (max-width: 768px) { .product-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 480px) { .product-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">URBANX STORE</div>
+    <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="loja.html">Loja</a>
+        <a href="colecoes.html">Coleções</a>
+        <a href="sobre.html">Sobre Nós</a>
+        <a href="contato.html">Contato</a>
+        <a href="carrinho.html">Carrinho 🛒</a>
+        <input type="text" placeholder="Busca 🔍">
+    </nav>
+</header>
+
+<h1>Loja URBANX STORE</h1>
+
+<main class="main-content">
+    <aside class="sidebar">
+        <h3>Filtros</h3>
+        <p><strong>Categoria:</strong></p>
+        <p><strong>Tamanho:</strong></p>
+        <p><strong>Cor:</strong></p>
+        <p><strong>Preço:</strong></p>
+    </aside>
+
+    <section class="product-grid">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x400" alt="Produto 1">
+            <h3>Camiseta Urban Style</h3>
+            <p>R$ 89,90</p>
+            <button>Adicionar ao Carrinho</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x400" alt="Produto 2">
+            <h3>Jaqueta Bomber</h3>
+            <p>R$ 249,90</p>
+            <button>Adicionar ao Carrinho</button>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x400" alt="Produto 3">
+            <h3>Calça Cargo</h3>
+            <p>R$ 159,90</p>
+            <button>Adicionar ao Carrinho</button>
+        </div>
+        </section>
+</main>
+
+</body>
+</html>
